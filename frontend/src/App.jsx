@@ -21,10 +21,9 @@ const App = () => {
     }
   };
 
-  // --- Inline Styles Objects for Jewelry Brand Theme ---
-  const goldAccent = '#BFA162'; // 👈 Hamara Gold color!
-  const darkBackground = '#121212'; // Deep Black
-  const cardBackground = '#1E1E1E'; // Slightly Lighter Black/Grey
+  const goldAccent = '#BFA162'; 
+  const darkBackground = '#121212';
+  const cardBackground = '#1E1E1E'; 
 
   const styles = {
     container: {
@@ -32,16 +31,14 @@ const App = () => {
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
-      // Luxurious dark gradient
       background: `radial-gradient(circle at center, #2c2c2c 0%, ${darkBackground} 100%)`,
       padding: '20px',
-      // Using a classic serif font for premium feel, falling back to sans-serif
       fontFamily: "'Playfair Display', serif, 'Segoe UI', serif"
     },
     card: {
       backgroundColor: cardBackground,
-      border: `1px solid ${goldAccent}33`, // Transparent Gold border
-      borderRadius: '8px', // Slightly sharper, more formal corners
+      border: `1px solid ${goldAccent}33`, 
+      borderRadius: '8px', 
       padding: '50px 40px',
       width: '100%',
       maxWidth: '480px',
@@ -52,13 +49,13 @@ const App = () => {
       textAlign: 'center',
       fontSize: '36px',
       fontWeight: '600',
-      color: goldAccent, // Golden heading
+      color: goldAccent, 
       marginBottom: '10px',
-      letterSpacing: '1px' // Elegant spacing
+      letterSpacing: '1px' 
     },
     subheading: {
       textAlign: 'center',
-      color: '#A0A0A0', // Muted text
+      color: '#A0A0A0', 
       marginBottom: '40px',
       fontSize: '16px',
       letterSpacing: '0.5px'
@@ -69,10 +66,10 @@ const App = () => {
     },
     input: {
       width: '100%',
-      backgroundColor: '#262626', // Input background
-      border: '1px solid #333', // Dark border
+      backgroundColor: '#262626', 
+      border: '1px solid #333',
       borderRadius: '4px',
-      padding: '14px 15px 14px 45px', // Spacious padding
+      padding: '14px 15px 14px 45px', 
       color: '#fff',
       outline: 'none',
       fontSize: '15px',
@@ -83,15 +80,15 @@ const App = () => {
       position: 'absolute',
       left: '15px',
       top: '14px',
-      color: goldAccent, // Gold icons
+      color: goldAccent, 
       width: '20px',
       height: '20px'
     },
     button: {
       width: '100%',
       padding: '16px',
-      backgroundColor: goldAccent, // Gold button
-      color: '#121212', // Dark text on button
+      backgroundColor: goldAccent,
+      color: '#121212', 
       border: 'none',
       borderRadius: '4px',
       fontSize: '16px',
@@ -103,7 +100,7 @@ const App = () => {
       gap: '10px',
       transition: 'background-color 0.3s, transform 0.1s',
       letterSpacing: '1px',
-      textTransform: 'uppercase', // All caps button text
+      textTransform: 'uppercase', 
       marginTop: '10px'
     }
   };
@@ -154,7 +151,7 @@ const App = () => {
             type="submit" 
             style={styles.button}
             onMouseOver={(e) => {
-                e.target.style.backgroundColor = '#D4B87C'; // Lighter gold on hover
+                e.target.style.backgroundColor = '#D4B87C'; 
                 e.target.style.transform = 'translateY(-1px)';
             }}
             onMouseOut={(e) => {
